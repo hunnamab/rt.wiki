@@ -1,4 +1,4 @@
-[RT checklist](https://github.com/secondfry/school21-checklists/blob/master/og_graphics_RT.pdf)
+[RT checklist PDF](https://github.com/secondfry/school21-checklists/blob/master/og_graphics_RT.pdf)
 
 ## Обязательная часть из RTv1
 
